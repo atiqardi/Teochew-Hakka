@@ -1,0 +1,1534 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Restoran Teochew &amp; Hakka | Pork-Free Chinese Restaurant in Ampang KL</title>
+    <meta name="description"
+        content="Restoran Teochew & Hakka is a pork-free Chinese Malaysian restaurant in Ampang, Kuala Lumpur, serving authentic Teochew and Hakka traditional dishes, family-style meals, porridge, seafood, and local favourites.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Restoran Teochew &amp; Hakka | Pork-Free Chinese Restaurant in Ampang KL">
+    <meta property="og:description"
+        content="Authentic Teochew and Hakka traditional dishes, family-style meals, porridge, seafood, and local favourites in Ampang, Kuala Lumpur.">
+    <meta property="og:image"
+        content="https://cdn.hungryfoody.com/1/800/gwpsvc/am/8q89636rsr6pq193tt7ppso219p2030s.xdu/restoran-teochew-hakka.jpg">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700;900&family=Source+Sans+3:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --red: #a32222;
+            --deep-red: #741616;
+            --red-dark: #4f0f0f;
+            --jade: #1f8061;
+            --jade-dark: #0f5d45;
+            --ivory: #fff7e8;
+            --ivory-2: #f5ead5;
+            --gold: #c49a44;
+            --gold-soft: #e5c878;
+            --wood: #4b2e1f;
+            --wood-dark: #2d1c14;
+            --charcoal: #25201c;
+            --muted: #72665a;
+            --white: #ffffff;
+            --shadow: 0 22px 58px rgba(45, 28, 20, .15);
+            --soft-shadow: 0 12px 32px rgba(45, 28, 20, .1);
+            --radius-xl: 30px;
+            --radius-lg: 22px;
+            --radius-md: 16px;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Source Sans 3', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            color: var(--charcoal);
+            background:
+                radial-gradient(circle at 12% 6%, rgba(195, 154, 68, .2), transparent 28%),
+                radial-gradient(circle at 88% 12%, rgba(31, 128, 97, .12), transparent 28%),
+                linear-gradient(180deg, #fffaf0 0%, #f5ead5 50%, #fff7e8 100%);
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: -1;
+            opacity: .34;
+            background-image:
+                linear-gradient(45deg, rgba(163, 34, 34, .05) 25%, transparent 25%),
+                linear-gradient(-45deg, rgba(163, 34, 34, .05) 25%, transparent 25%),
+                linear-gradient(45deg, transparent 75%, rgba(163, 34, 34, .05) 75%),
+                linear-gradient(-45deg, transparent 75%, rgba(163, 34, 34, .05) 75%);
+            background-position: 0 0, 0 11px, 11px -11px, -11px 0;
+            background-size: 22px 22px;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+        .font-heritage {
+            font-family: 'Noto Serif SC', Georgia, serif;
+        }
+
+        .section-padding {
+            padding: 104px 0;
+        }
+
+        .section-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 16px;
+            color: var(--red);
+            font-size: .78rem;
+            font-weight: 900;
+            letter-spacing: .18em;
+            text-transform: uppercase;
+        }
+
+        .section-eyebrow::before {
+            content: "";
+            width: 34px;
+            height: 2px;
+            background: var(--gold);
+            border-radius: 99px;
+        }
+
+        .section-title {
+            margin-bottom: 20px;
+            color: var(--red-dark);
+            font-family: 'Noto Serif SC', Georgia, serif;
+            font-size: clamp(2.25rem, 4.9vw, 4.65rem);
+            font-weight: 900;
+            letter-spacing: -.045em;
+            line-height: 1.05;
+        }
+
+        .section-copy {
+            max-width: 730px;
+            color: var(--muted);
+            font-size: 1.07rem;
+            line-height: 1.82;
+        }
+
+        .btn-restaurant {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            min-height: 48px;
+            padding: 13px 22px;
+            border-radius: 999px;
+            font-weight: 900;
+            line-height: 1;
+            transition: transform .28s ease, box-shadow .28s ease, background .28s ease, color .28s ease, border-color .28s ease;
+            white-space: nowrap;
+        }
+
+        .btn-red {
+            color: var(--ivory);
+            background: linear-gradient(135deg, var(--red), var(--deep-red));
+            box-shadow: 0 14px 30px rgba(163, 34, 34, .28);
+            border: 1px solid transparent;
+        }
+
+        .btn-red:hover {
+            color: var(--ivory);
+            transform: translateY(-3px);
+            box-shadow: 0 18px 40px rgba(163, 34, 34, .38);
+        }
+
+        .btn-ivory {
+            color: var(--red-dark);
+            background: rgba(255, 247, 232, .94);
+            border: 1px solid rgba(196, 154, 68, .44);
+            box-shadow: 0 14px 32px rgba(45, 28, 20, .1);
+        }
+
+        .btn-ivory:hover {
+            color: var(--red-dark);
+            background: var(--white);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+
+        .btn-outline-trad {
+            color: var(--red-dark);
+            background: rgba(255, 255, 255, .62);
+            border: 1px solid rgba(116, 22, 22, .22);
+        }
+
+        .btn-outline-trad:hover {
+            color: var(--ivory);
+            background: var(--red);
+            border-color: var(--red);
+            transform: translateY(-3px);
+            box-shadow: var(--soft-shadow);
+        }
+
+        .navbar-restaurant {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 999;
+            padding: 18px 0;
+            transition: all .3s ease;
+        }
+
+        .navbar-restaurant.scrolled {
+            padding: 10px 0;
+            background: rgba(255, 247, 232, .93);
+            backdrop-filter: blur(18px);
+            border-bottom: 1px solid rgba(196, 154, 68, .24);
+            box-shadow: 0 12px 30px rgba(45, 28, 20, .08);
+        }
+
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--ivory);
+            font-family: 'Noto Serif SC', Georgia, serif;
+            font-weight: 900;
+            font-size: clamp(1rem, 2.2vw, 1.34rem);
+            letter-spacing: -.02em;
+        }
+
+        .brand-mark {
+            width: 40px;
+            height: 40px;
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            color: var(--ivory);
+            background: linear-gradient(135deg, var(--red), var(--deep-red));
+            border: 2px solid rgba(229, 200, 120, .75);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, .16);
+            font-size: .96rem;
+        }
+
+        .navbar-restaurant.scrolled .navbar-brand,
+        .navbar-restaurant.scrolled .nav-link,
+        .navbar-restaurant.scrolled .navbar-toggler {
+            color: var(--charcoal);
+        }
+
+        .navbar-nav .nav-link {
+            position: relative;
+            color: rgba(255, 247, 232, .92);
+            padding: 10px 13px !important;
+            font-size: .94rem;
+            font-weight: 800;
+        }
+
+        .navbar-nav .nav-link::after {
+            content: "";
+            position: absolute;
+            left: 13px;
+            right: 13px;
+            bottom: 6px;
+            height: 2px;
+            border-radius: 99px;
+            background: var(--gold-soft);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform .28s ease;
+        }
+
+        .navbar-nav .nav-link:hover::after,
+        .navbar-nav .nav-link.active::after {
+            transform: scaleX(1);
+        }
+
+        .navbar-toggler {
+            color: var(--ivory);
+            border-color: rgba(255, 247, 232, .42);
+            box-shadow: none !important;
+        }
+
+        .nav-cta-wrap {
+            gap: 10px;
+        }
+
+        .hero {
+            min-height: 100svh;
+            position: relative;
+            display: grid;
+            align-items: center;
+            isolation: isolate;
+            overflow: hidden;
+            padding: 150px 0 92px;
+            color: var(--ivory);
+            background: var(--wood-dark);
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            z-index: -3;
+            background-image: url('https://cdn.hungryfoody.com/1/800/gwpsvc/am/1o8os99qp8t4019to2546339p045r4r7.xdu/restoran-teochew-hakka.jpg');
+            background-size: cover;
+            background-position: center;
+            transform: scale(1.04);
+            filter: saturate(1.06) contrast(1.04);
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: -2;
+            background:
+                radial-gradient(circle at 74% 36%, rgba(196, 154, 68, .24), transparent 25%),
+                linear-gradient(90deg, rgba(45, 18, 14, .9) 0%, rgba(116, 22, 22, .76) 44%, rgba(45, 28, 20, .38) 100%);
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            inset: auto 0 0;
+            height: 24%;
+            z-index: -1;
+            background: linear-gradient(180deg, transparent, #fff7e8 92%);
+        }
+
+        .hero-content {
+            max-width: 850px;
+        }
+
+        .pork-free-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 24px;
+            padding: 10px 15px;
+            border-radius: 999px;
+            color: var(--ivory);
+            background: rgba(31, 128, 97, .78);
+            border: 1px solid rgba(229, 200, 120, .5);
+            backdrop-filter: blur(10px);
+            font-weight: 900;
+            box-shadow: 0 12px 32px rgba(0, 0, 0, .18);
+        }
+
+        .hero h1 {
+            margin-bottom: 24px;
+            font-family: 'Noto Serif SC', Georgia, serif;
+            font-size: clamp(3rem, 7.5vw, 7.1rem);
+            font-weight: 900;
+            letter-spacing: -.06em;
+            line-height: .94;
+            text-shadow: 0 18px 50px rgba(0, 0, 0, .34);
+        }
+
+        .hero p {
+            max-width: 760px;
+            margin-bottom: 30px;
+            color: rgba(255, 247, 232, .9);
+            font-size: clamp(1rem, 2vw, 1.25rem);
+            line-height: 1.78;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            align-items: center;
+        }
+
+        .hero-trust {
+            margin-top: 30px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .trust-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 13px;
+            border-radius: 999px;
+            background: rgba(255, 247, 232, .12);
+            border: 1px solid rgba(255, 247, 232, .18);
+            color: rgba(255, 247, 232, .86);
+            font-weight: 800;
+            backdrop-filter: blur(10px);
+        }
+
+        .hero-side-card {
+            position: absolute;
+            right: min(5vw, 72px);
+            bottom: 94px;
+            width: min(360px, 86vw);
+            overflow: hidden;
+            border-radius: var(--radius-xl);
+            background: rgba(255, 247, 232, .92);
+            border: 1px solid rgba(229, 200, 120, .45);
+            box-shadow: var(--shadow);
+            backdrop-filter: blur(16px);
+            color: var(--charcoal);
+        }
+
+        .hero-side-card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .hero-side-card-body {
+            padding: 22px;
+        }
+
+        .hero-side-card h3 {
+            margin: 0 0 8px;
+            color: var(--red-dark);
+            font-family: 'Noto Serif SC', Georgia, serif;
+            font-weight: 900;
+        }
+
+        .hero-side-card p {
+            margin: 0;
+            color: var(--muted);
+            font-size: .96rem;
+            line-height: 1.6;
+        }
+
+        .about-photo-card {
+            position: relative;
+            padding: 16px;
+            border-radius: calc(var(--radius-xl) + 10px);
+            background: linear-gradient(135deg, rgba(255, 255, 255, .74), rgba(229, 200, 120, .18));
+            border: 1px solid rgba(196, 154, 68, .28);
+            box-shadow: var(--shadow);
+        }
+
+        .about-photo-card::before {
+            content: "";
+            position: absolute;
+            right: -18px;
+            top: -18px;
+            width: 122px;
+            height: 122px;
+            border-radius: 32px;
+            z-index: -1;
+            background: rgba(31, 128, 97, .14);
+            transform: rotate(8deg);
+        }
+
+        .about-photo-card img {
+            width: 100%;
+            height: 540px;
+            object-fit: cover;
+            border-radius: var(--radius-xl);
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 13px;
+            margin-top: 30px;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            padding: 14px 15px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, .7);
+            border: 1px solid rgba(196, 154, 68, .24);
+            box-shadow: 0 10px 24px rgba(45, 28, 20, .06);
+            font-weight: 900;
+        }
+
+        .feature-item i {
+            color: var(--jade);
+        }
+
+        .dishes-section {
+            position: relative;
+            overflow: hidden;
+            color: var(--ivory);
+            background:
+                linear-gradient(180deg, rgba(79, 15, 15, .97), rgba(45, 28, 20, .98)),
+                url('https://cdn.hungryfoody.com/1/800/gwpsvc/am/p82o89904osqps873q155790t3q79r40.xdu/restoran-teochew-hakka.jpg') center/cover fixed;
+        }
+
+        .dishes-section .section-title {
+            color: var(--ivory);
+        }
+
+        .dishes-section .section-copy {
+            color: rgba(255, 247, 232, .78);
+        }
+
+        .dishes-section .section-eyebrow {
+            color: var(--gold-soft);
+        }
+
+        .dish-card {
+            height: 100%;
+            overflow: hidden;
+            border-radius: var(--radius-lg);
+            background: rgba(255, 247, 232, .96);
+            border: 1px solid rgba(229, 200, 120, .38);
+            box-shadow: 0 22px 50px rgba(0, 0, 0, .24);
+            transition: transform .32s ease, box-shadow .32s ease;
+        }
+
+        .dish-card:hover {
+            transform: translateY(-9px);
+            box-shadow: 0 30px 68px rgba(0, 0, 0, .33);
+        }
+
+        .dish-img {
+            position: relative;
+            height: 230px;
+            overflow: hidden;
+        }
+
+        .dish-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform .62s ease;
+        }
+
+        .dish-card:hover .dish-img img {
+            transform: scale(1.07);
+        }
+
+        .dish-label {
+            position: absolute;
+            left: 16px;
+            bottom: 16px;
+            padding: 8px 11px;
+            border-radius: 999px;
+            color: var(--ivory);
+            background: rgba(31, 128, 97, .88);
+            font-size: .78rem;
+            font-weight: 900;
+        }
+
+        .dish-body {
+            padding: 24px;
+            color: var(--charcoal);
+        }
+
+        .dish-body h3 {
+            margin: 0 0 10px;
+            color: var(--red-dark);
+            font-family: 'Noto Serif SC', Georgia, serif;
+            font-size: 1.42rem;
+            font-weight: 900;
+            line-height: 1.18;
+        }
+
+        .dish-body p {
+            margin: 0;
+            color: var(--muted);
+            line-height: 1.62;
+        }
+
+        .porkfree-section {
+            background:
+                radial-gradient(circle at 15% 28%, rgba(229, 200, 120, .28), transparent 24%),
+                linear-gradient(135deg, #fff7e8 0%, #f4e6cd 100%);
+        }
+
+        .porkfree-panel {
+            position: relative;
+            overflow: hidden;
+            padding: clamp(30px, 6vw, 62px);
+            border-radius: var(--radius-xl);
+            background: linear-gradient(135deg, var(--jade-dark), var(--jade));
+            color: var(--ivory);
+            box-shadow: var(--shadow);
+        }
+
+        .porkfree-panel::after {
+            content: "猪-free";
+            position: absolute;
+            right: -18px;
+            bottom: -46px;
+            color: rgba(255, 255, 255, .08);
+            font-family: 'Noto Serif SC', Georgia, serif;
+            font-size: clamp(5rem, 16vw, 12rem);
+            font-weight: 900;
+            line-height: 1;
+            pointer-events: none;
+        }
+
+        .porkfree-icon {
+            width: 76px;
+            height: 76px;
+            display: grid;
+            place-items: center;
+            margin-bottom: 22px;
+            border-radius: 24px;
+            color: var(--jade-dark);
+            background: var(--ivory);
+            box-shadow: 0 16px 34px rgba(0, 0, 0, .18);
+            font-size: 1.8rem;
+        }
+
+        .porkfree-panel h2 {
+            position: relative;
+            z-index: 1;
+            margin-bottom: 16px;
+            font-family: 'Noto Serif SC', Georgia, serif;
+            font-size: clamp(2.1rem, 5vw, 4.4rem);
+            font-weight: 900;
+            letter-spacing: -.04em;
+        }
+
+        .porkfree-panel p {
+            position: relative;
+            z-index: 1;
+            max-width: 860px;
+            margin-bottom: 0;
+            color: rgba(255, 247, 232, .9);
+            font-size: 1.12rem;
+            line-height: 1.78;
+        }
+
+        .porkfree-note {
+            position: relative;
+            z-index: 1;
+            display: inline-flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-top: 26px;
+            padding: 14px 16px;
+            border-radius: var(--radius-md);
+            background: rgba(255, 255, 255, .12);
+            border: 1px solid rgba(255, 255, 255, .2);
+            color: rgba(255, 247, 232, .9);
+            line-height: 1.5;
+        }
+
+        .experience-card {
+            height: 100%;
+            padding: 34px;
+            border-radius: var(--radius-lg);
+            background: rgba(255, 255, 255, .72);
+            border: 1px solid rgba(196, 154, 68, .22);
+            box-shadow: var(--soft-shadow);
+            transition: transform .3s ease, background .3s ease;
+        }
+
+        .experience-card:hover {
+            transform: translateY(-8px);
+            background: rgba(255, 255, 255, .92);
+        }
+
+        .experience-icon {
+            width: 64px;
+            height: 64px;
+            display: grid;
+            place-items: center;
+            margin-bottom: 20px;
+            border-radius: 20px;
+            color: var(--ivory);
+            background: linear-gradient(135deg, var(--red), var(--red-dark));
+            box-shadow: 0 14px 30px rgba(116, 22, 22, .24);
+            font-size: 1.45rem;
+        }
+
+        .experience-card h3 {
+            margin-bottom: 10px;
+            color: var(--red-dark);
+            font-family: 'Noto Serif SC', Georgia, serif;
+            font-weight: 900;
+        }
+
+        .experience-card p {
+            margin: 0;
+            color: var(--muted);
+            line-height: 1.7;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 18px;
+        }
+
+        .gallery-item {
+            position: relative;
+            min-height: 250px;
+            overflow: hidden;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--soft-shadow);
+            border: 1px solid rgba(196, 154, 68, .22);
+            background: var(--ivory-2);
+        }
+
+        .gallery-item.large {
+            grid-column: span 6;
+            min-height: 430px;
+        }
+
+        .gallery-item.medium {
+            grid-column: span 3;
+            min-height: 430px;
+        }
+
+        .gallery-item.wide {
+            grid-column: span 4;
+            min-height: 280px;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform .65s ease, filter .65s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.06);
+            filter: saturate(1.12) brightness(.9);
+        }
+
+        .gallery-caption {
+            position: absolute;
+            left: 14px;
+            right: 14px;
+            bottom: 14px;
+            padding: 12px 14px;
+            border-radius: 16px;
+            color: var(--ivory);
+            background: rgba(45, 28, 20, .56);
+            backdrop-filter: blur(10px);
+            font-weight: 900;
+            transform: translateY(10px);
+            opacity: 0;
+            transition: all .28s ease;
+        }
+
+        .gallery-item:hover .gallery-caption {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .visit-section {
+            background: linear-gradient(180deg, #fff7e8 0%, #f5ead5 100%);
+        }
+
+        .visit-card {
+            height: 100%;
+            padding: 38px;
+            border-radius: var(--radius-xl);
+            background: rgba(255, 255, 255, .76);
+            border: 1px solid rgba(196, 154, 68, .26);
+            box-shadow: var(--shadow);
+        }
+
+        .detail-row {
+            display: flex;
+            gap: 14px;
+            padding: 17px 0;
+            border-bottom: 1px solid rgba(196, 154, 68, .22);
+        }
+
+        .detail-row:last-child {
+            border-bottom: 0;
+        }
+
+        .detail-row i {
+            width: 42px;
+            height: 42px;
+            flex: 0 0 42px;
+            display: grid;
+            place-items: center;
+            border-radius: 14px;
+            color: var(--ivory);
+            background: var(--red);
+        }
+
+        .detail-row h4 {
+            margin: 0 0 5px;
+            color: var(--red-dark);
+            font-size: 1rem;
+            font-weight: 900;
+        }
+
+        .detail-row p {
+            margin: 0;
+            color: var(--muted);
+            line-height: 1.62;
+        }
+
+        .hours-box {
+            margin-top: 24px;
+            padding: 20px;
+            border-radius: var(--radius-lg);
+            background: linear-gradient(135deg, rgba(163, 34, 34, .08), rgba(31, 128, 97, .09));
+            border: 1px solid rgba(196, 154, 68, .22);
+        }
+
+        .hours-note {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-top: 14px;
+            padding: 12px 14px;
+            border-radius: 14px;
+            color: var(--deep-red);
+            background: rgba(255, 255, 255, .6);
+            font-size: .92rem;
+            line-height: 1.5;
+        }
+
+        .map-placeholder {
+            position: relative;
+            min-height: 100%;
+            overflow: hidden;
+            display: grid;
+            align-items: end;
+            padding: 34px;
+            border-radius: var(--radius-xl);
+            color: var(--ivory);
+            background:
+                linear-gradient(135deg, rgba(79, 15, 15, .9), rgba(45, 28, 20, .82)),
+                url('https://cdn.hungryfoody.com/1/800/gwpsvc/am/1o8os99qp8t4019to2546339p045r4r7.xdu/restoran-teochew-hakka.jpg') center/cover;
+            border: 1px solid rgba(196, 154, 68, .32);
+            box-shadow: var(--shadow);
+        }
+
+        .map-placeholder::before {
+            content: "";
+            position: absolute;
+            inset: 24px;
+            border-radius: var(--radius-lg);
+            border: 1px dashed rgba(229, 200, 120, .6);
+            pointer-events: none;
+        }
+
+        .map-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .map-pin {
+            width: 76px;
+            height: 76px;
+            display: grid;
+            place-items: center;
+            margin-bottom: 22px;
+            border-radius: 50%;
+            color: var(--red-dark);
+            background: var(--gold-soft);
+            box-shadow: 0 18px 42px rgba(0, 0, 0, .28);
+            font-size: 1.9rem;
+        }
+
+        .contact-strip {
+            margin-top: 34px;
+            padding: 24px;
+            border-radius: var(--radius-lg);
+            color: var(--ivory);
+            background: linear-gradient(135deg, var(--wood-dark), var(--red-dark));
+            box-shadow: var(--soft-shadow);
+        }
+
+        .footer {
+            padding: 70px 0 30px;
+            color: rgba(255, 247, 232, .78);
+            background: var(--wood-dark);
+        }
+
+        .footer-brand {
+            margin-bottom: 12px;
+            color: var(--ivory);
+            font-family: 'Noto Serif SC', Georgia, serif;
+            font-size: 1.9rem;
+            font-weight: 900;
+            letter-spacing: -.02em;
+        }
+
+        .footer p {
+            line-height: 1.76;
+        }
+
+        .footer-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            margin-right: 18px;
+            margin-bottom: 10px;
+            color: rgba(255, 247, 232, .78);
+            font-weight: 800;
+            transition: color .25s ease;
+        }
+
+        .footer-link:hover {
+            color: var(--gold-soft);
+        }
+
+        .concept-note {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 14px;
+            border-radius: 999px;
+            color: var(--gold-soft);
+            background: rgba(255, 255, 255, .06);
+            border: 1px solid rgba(229, 200, 120, .18);
+            font-size: .9rem;
+            font-weight: 800;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity .7s ease, transform .7s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (max-width: 1199.98px) {
+            .hero-side-card {
+                position: relative;
+                right: auto;
+                bottom: auto;
+                margin-top: 42px;
+            }
+        }
+
+        @media (max-width: 991.98px) {
+            .navbar-collapse {
+                margin-top: 16px;
+                padding: 18px;
+                border-radius: 22px;
+                background: rgba(255, 247, 232, .96);
+                box-shadow: var(--soft-shadow);
+            }
+
+            .navbar-nav .nav-link,
+            .navbar-restaurant .navbar-collapse .nav-link {
+                color: var(--charcoal);
+            }
+
+            .nav-cta-wrap {
+                margin-top: 12px;
+            }
+
+            .section-padding {
+                padding: 82px 0;
+            }
+
+            .about-photo-card img {
+                height: 430px;
+            }
+
+            .gallery-item.large,
+            .gallery-item.medium,
+            .gallery-item.wide {
+                grid-column: span 6;
+                min-height: 310px;
+            }
+        }
+
+        @media (max-width: 767.98px) {
+            .hero {
+                min-height: auto;
+                padding-top: 130px;
+            }
+
+            .hero-actions .btn-restaurant {
+                width: 100%;
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-item.large,
+            .gallery-item.medium,
+            .gallery-item.wide {
+                grid-column: span 1;
+                min-height: 300px;
+            }
+
+            .visit-card {
+                padding: 26px;
+            }
+
+            .map-placeholder {
+                min-height: 420px;
+                padding: 28px;
+            }
+
+            .contact-strip .btn-restaurant {
+                width: 100%;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation-duration: .01ms !important;
+                scroll-behavior: auto !important;
+                transition-duration: .01ms !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-restaurant" aria-label="Main navigation">
+        <div class="container">
+            <a class="navbar-brand" href="#home" aria-label="Restoran Teochew and Hakka home">
+                <span class="brand-mark">潮</span>
+                <span>Restoran Teochew &amp; Hakka</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#dishes">Signature Dishes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#visit">Visit</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+                <div class="d-flex flex-column flex-lg-row nav-cta-wrap ms-lg-3">
+                    <a class="btn-restaurant btn-ivory" href="https://wa.me/60162560181" target="_blank"
+                        rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a>
+                    <a class="btn-restaurant btn-red"
+                        href="https://www.google.com/maps/search/?api=1&query=Restoran%20Teochew%20%26%20Hakka%20363-1%20Jalan%20Ampang%20Batu%204"
+                        target="_blank" rel="noopener"><i class="fa-solid fa-location-dot"></i> Get Directions</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-bg" aria-hidden="true"></div>
+            <div class="container position-relative">
+                <div class="hero-content reveal">
+                    <div class="pork-free-badge"><i class="fa-solid fa-bowl-rice"></i> Pork-Free Chinese Restaurant
+                    </div>
+                    <h1>Authentic Teochew &amp; Hakka Flavours in Ampang</h1>
+                    <p>Traditional Chinese Malaysian dishes, comforting family-style meals, and pork-free dining in
+                        Kuala Lumpur.</p>
+                    <div class="hero-actions">
+                        <a href="#dishes" class="btn-restaurant btn-red"><i class="fa-solid fa-utensils"></i> View
+                            Signature Dishes</a>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Restoran%20Teochew%20%26%20Hakka%20363-1%20Jalan%20Ampang%20Batu%204"
+                            target="_blank" rel="noopener" class="btn-restaurant btn-ivory"><i
+                                class="fa-solid fa-location-arrow"></i> Get Directions</a>
+                    </div>
+                    <div class="hero-trust">
+                        <span class="trust-chip"><i class="fa-solid fa-people-group"></i> Family-style meals</span>
+                        <span class="trust-chip"><i class="fa-solid fa-fish"></i> Seafood favourites</span>
+                        <span class="trust-chip"><i class="fa-solid fa-store"></i> Ampang, Kuala Lumpur</span>
+                    </div>
+                </div>
+
+                <aside class="hero-side-card reveal" aria-label="Restaurant highlight">
+                    <img src="https://cdn.hungryfoody.com/1/800/gwpsvc/am/8q89636rsr6pq193tt7ppso219p2030s.xdu/restoran-teochew-hakka.jpg"
+                        alt="Freshwater prawn lala meehoon soup at Restoran Teochew and Hakka" width="720" height="480"
+                        loading="lazy"
+                        data-fallback="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=80">
+                    <div class="hero-side-card-body">
+                        <h3>Comfort dishes for sharing</h3>
+                        <p>From porridge and noodles to seafood plates, the concept highlights warm, familiar dining for
+                            families and groups.</p>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <section id="about" class="section-padding">
+            <div class="container">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-6 reveal">
+                        <div class="about-photo-card">
+                            <img src="https://cdn.hungryfoody.com/1/800/gwpsvc/am/679rr7195o081o269197r832q359o5pq.xdu/restoran-teochew-hakka.jpg"
+                                alt="Traditional Chinese Malaysian restaurant dish" width="900" height="1100"
+                                loading="lazy"
+                                data-fallback="https://images.unsplash.com/photo-1555126634-323283e090fa?auto=format&fit=crop&w=900&q=80">
+                        </div>
+                    </div>
+                    <div class="col-lg-6 reveal">
+                        <span class="section-eyebrow">About the Restaurant</span>
+                        <h2 class="section-title">Traditional Recipes, Family-Style Comfort</h2>
+                        <p class="section-copy">Restoran Teochew &amp; Hakka serves authentic traditional Chinese
+                            Malaysian dishes inspired by Teochew and Hakka cooking. From comforting porridge and seafood
+                            dishes to family-style plates made for sharing, the restaurant brings familiar flavours to
+                            the table in a welcoming pork-free setting.</p>
+                        <div class="feature-grid">
+                            <div class="feature-item"><i class="fa-solid fa-bowl-food"></i> Authentic Teochew &amp;
+                                Hakka dishes</div>
+                            <div class="feature-item"><i class="fa-solid fa-circle-check"></i> Pork-free restaurant
+                            </div>
+                            <div class="feature-item"><i class="fa-solid fa-users"></i> Family-style dining</div>
+                            <div class="feature-item"><i class="fa-solid fa-location-dot"></i> Located in Ampang, Kuala
+                                Lumpur</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="dishes" class="section-padding dishes-section">
+            <div class="container">
+                <div class="row justify-content-between align-items-end mb-5 g-4">
+                    <div class="col-lg-7 reveal">
+                        <span class="section-eyebrow">Signature Dishes</span>
+                        <h2 class="section-title">Traditional Comfort, Served for Sharing</h2>
+                    </div>
+                    <div class="col-lg-5 reveal">
+                        <p class="section-copy mb-0">Menu highlights are written as an editable concept. Final dish
+                            names, descriptions, photos, and availability should be confirmed by the restaurant owner
+                            before launch.</p>
+                    </div>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-6 col-xl-3 reveal">
+                        <article class="dish-card">
+                            <div class="dish-img"><img
+                                    src="https://cdn.hungryfoody.com/1/800/gwpsvc/am/p82o89904osqps873q155790t3q79r40.xdu/restoran-teochew-hakka.jpg"
+                                    alt="Teochew porridge style comfort dish" width="600" height="450" loading="lazy"
+                                    data-fallback="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=900&q=80"><span
+                                    class="dish-label">Comfort</span></div>
+                            <div class="dish-body">
+                                <h3>Teochew Porridge</h3>
+                                <p>Comforting rice porridge served with traditional side dishes.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-3 reveal">
+                        <article class="dish-card">
+                            <div class="dish-img"><img
+                                    src="https://cdn.hungryfoody.com/1/800/gwpsvc/am/679rr7195o081o269197r832q359o5pq.xdu/restoran-teochew-hakka.jpg"
+                                    alt="Hakka yam abacus style dish" width="600" height="450" loading="lazy"
+                                    data-fallback="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=80"><span
+                                    class="dish-label">Hakka</span></div>
+                            <div class="dish-body">
+                                <h3>Hakka Yam Abacus</h3>
+                                <p>A traditional Hakka dish with chewy yam pieces and savoury seasoning.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-3 reveal">
+                        <article class="dish-card">
+                            <div class="dish-img"><img
+                                    src="https://media-cdn.yummyadvisor.com/store/e134f375-e111-4207-8501-459c206a0b75.jpg?x-oss-process=style%2Ftype_15"
+                                    alt="Eight Treasure Duck style sharing dish" width="600" height="450" loading="lazy"
+                                    data-fallback="https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=900&q=80"><span
+                                    class="dish-label">Sharing</span></div>
+                            <div class="dish-body">
+                                <h3>Eight Treasure Duck</h3>
+                                <p>Classic Chinese-style duck dish made for sharing.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-3 reveal">
+                        <article class="dish-card">
+                            <div class="dish-img"><img
+                                    src="https://media-cdn.yummyadvisor.com/store/e134f375-e111-4207-8501-459c206a0b75.jpg?x-oss-process=style%2Ftype_15"
+                                    alt="Bak Fa chicken crispy boneless chicken" width="600" height="450" loading="lazy"
+                                    data-fallback="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=900&q=80"><span
+                                    class="dish-label">Classic</span></div>
+                            <div class="dish-body">
+                                <h3>Bak Fa Chicken</h3>
+                                <p>Crispy boneless chicken with fish paste filling.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-3 reveal">
+                        <article class="dish-card">
+                            <div class="dish-img"><img
+                                    src="https://media-cdn.yummyadvisor.com/store/65ca384d-cae5-476b-8426-2a96522387dc.jpg?x-oss-process=style%2Ftype_15"
+                                    alt="Seafood dish close-up" width="600" height="450" loading="lazy"
+                                    data-fallback="https://images.unsplash.com/photo-1559737558-2f5a35f4523b?auto=format&fit=crop&w=900&q=80"><span
+                                    class="dish-label">Seafood</span></div>
+                            <div class="dish-body">
+                                <h3>Seafood Dishes</h3>
+                                <p>Fresh seafood cooked in classic Chinese Malaysian style.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-3 reveal">
+                        <article class="dish-card">
+                            <div class="dish-img"><img
+                                    src="https://cdn.hungryfoody.com/1/800/gwpsvc/am/8q89636rsr6pq193tt7ppso219p2030s.xdu/restoran-teochew-hakka.jpg"
+                                    alt="Freshwater prawn lala meehoon soup" width="600" height="450" loading="lazy"
+                                    data-fallback="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=80"><span
+                                    class="dish-label">Noodles</span></div>
+                            <div class="dish-body">
+                                <h3>Lala Meehoon Soup</h3>
+                                <p>Flavourful noodle soup with seafood broth.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-3 reveal">
+                        <article class="dish-card">
+                            <div class="dish-img"><img
+                                    src="https://cdn.hungryfoody.com/1/800/gwpsvc/am/q1o636t5596417qopoopt73402086t39.xdu/restoran-teochew-hakka.jpg"
+                                    alt="Nasi lemak ayam rendang" width="600" height="450" loading="lazy"
+                                    data-fallback="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=900&q=80"><span
+                                    class="dish-label">Local Favourite</span></div>
+                            <div class="dish-body">
+                                <h3>Nasi Lemak Ayam Rendang</h3>
+                                <p>Local favourite with fragrant coconut rice and rich rendang.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-3 reveal">
+                        <article class="dish-card">
+                            <div class="dish-img"><img
+                                    src="https://cdn.hungryfoody.com/1/800/gwpsvc/am/09t4pqp401tr7po7tr921sqq0483426q.xdu/restoran-teochew-hakka.jpg"
+                                    alt="Family sharing vegetable plate" width="600" height="450" loading="lazy"
+                                    data-fallback="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=80"><span
+                                    class="dish-label">Group Dining</span></div>
+                            <div class="dish-body">
+                                <h3>Family Sharing Plates</h3>
+                                <p>Generous dishes made for group dining.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding porkfree-section">
+            <div class="container reveal">
+                <div class="porkfree-panel">
+                    <div class="porkfree-icon"><i class="fa-solid fa-circle-check"></i></div>
+                    <h2>Pork-Free Chinese Dining</h2>
+                    <p>Enjoy traditional Chinese dishes in a pork-free setting, suitable for families and groups looking
+                        for comforting Teochew and Hakka flavours in Kuala Lumpur.</p>
+                    <div class="porkfree-note"><i class="fa-solid fa-circle-info mt-1"></i><span>This concept uses
+                            “pork-free” only. Do not display halal certification icons or halal claims unless
+                            certification is confirmed by the restaurant owner.</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container">
+                <div class="row justify-content-center text-center mb-5">
+                    <div class="col-lg-8 reveal">
+                        <span class="section-eyebrow justify-content-center">Dining Experience</span>
+                        <h2 class="section-title">Made for Families, Groups &amp; Everyday Meals</h2>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4 reveal">
+                        <div class="experience-card">
+                            <div class="experience-icon"><i class="fa-solid fa-bowl-rice"></i></div>
+                            <h3>Family Lunch</h3>
+                            <p>Comforting dishes, warm service, and shareable plates for parents, children, and
+                                relatives gathering around the table.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 reveal">
+                        <div class="experience-card">
+                            <div class="experience-icon"><i class="fa-solid fa-people-group"></i></div>
+                            <h3>Group Dinner</h3>
+                            <p>Generous seafood, noodles, vegetables, and classic dishes designed for friends,
+                                colleagues, and celebrations.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 reveal">
+                        <div class="experience-card">
+                            <div class="experience-icon"><i class="fa-solid fa-chopsticks"></i></div>
+                            <h3>Casual Everyday Dining</h3>
+                            <p>A reliable Ampang spot for office lunches, simple weeknight meals, and familiar Chinese
+                                Malaysian comfort food.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="section-padding pt-0">
+            <div class="container">
+                <div class="row justify-content-between align-items-end mb-5 g-4">
+                    <div class="col-lg-7 reveal">
+                        <span class="section-eyebrow">Gallery</span>
+                        <h2 class="section-title">Warm Tables, Seafood Favourites &amp; Traditional Dishes</h2>
+                    </div>
+                    <div class="col-lg-4 text-lg-end reveal">
+                        <a class="btn-restaurant btn-outline-trad" href="https://www.instagram.com/teochewhakka/"
+                            target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> Follow Instagram</a>
+                    </div>
+                </div>
+
+                <div class="gallery-grid reveal">
+                    <figure class="gallery-item large">
+                        <img src="https://cdn.hungryfoody.com/1/800/gwpsvc/am/1o8os99qp8t4019to2546339p045r4r7.xdu/restoran-teochew-hakka.jpg"
+                            alt="Restaurant dine-in image" width="900" height="700" loading="lazy"
+                            data-fallback="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1000&q=80">
+                        <figcaption class="gallery-caption">Restaurant dining</figcaption>
+                    </figure>
+                    <figure class="gallery-item medium">
+                        <img src="https://cdn.hungryfoody.com/1/800/gwpsvc/am/8q89636rsr6pq193tt7ppso219p2030s.xdu/restoran-teochew-hakka.jpg"
+                            alt="Lala meehoon soup" width="700" height="900" loading="lazy"
+                            data-fallback="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=80">
+                        <figcaption class="gallery-caption">Lala meehoon soup</figcaption>
+                    </figure>
+                    <figure class="gallery-item medium">
+                        <img src="https://cdn.hungryfoody.com/1/800/gwpsvc/am/q1o636t5596417qopoopt73402086t39.xdu/restoran-teochew-hakka.jpg"
+                            alt="Nasi lemak ayam rendang" width="700" height="900" loading="lazy"
+                            data-fallback="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=900&q=80">
+                        <figcaption class="gallery-caption">Local favourite</figcaption>
+                    </figure>
+                    <figure class="gallery-item wide">
+                        <img src="https://cdn.hungryfoody.com/1/800/gwpsvc/am/7t203o05924737594st277p01p1996so.xdu/restoran-teochew-hakka.jpg"
+                            alt="Spicy lala meehoon" width="800" height="560" loading="lazy"
+                            data-fallback="https://images.unsplash.com/photo-1555126634-323283e090fa?auto=format&fit=crop&w=900&q=80">
+                        <figcaption class="gallery-caption">Spicy noodle dishes</figcaption>
+                    </figure>
+                    <figure class="gallery-item wide">
+                        <img src="https://cdn.hungryfoody.com/1/800/gwpsvc/am/297547so39s32t27q29sqq84s4o548po.xdu/restoran-teochew-hakka.jpg"
+                            alt="Sambal petai with prawn" width="800" height="560" loading="lazy"
+                            data-fallback="https://images.unsplash.com/photo-1559737558-2f5a35f4523b?auto=format&fit=crop&w=900&q=80">
+                        <figcaption class="gallery-caption">Seafood plates</figcaption>
+                    </figure>
+                    <figure class="gallery-item wide">
+                        <img src="https://cdn.hungryfoody.com/1/800/gwpsvc/am/16485r9t163trro731081qs37q973o47.xdu/restoran-teochew-hakka.jpg"
+                            alt="Big freshwater prawn noodle" width="800" height="560" loading="lazy"
+                            data-fallback="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=80">
+                        <figcaption class="gallery-caption">Sang har mee</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section id="visit" class="section-padding visit-section">
+            <div class="container">
+                <div class="row g-4 align-items-stretch">
+                    <div class="col-lg-6 reveal">
+                        <div class="visit-card">
+                            <span class="section-eyebrow">Visit</span>
+                            <h2 class="section-title">Visit Us in Ampang</h2>
+
+                            <div class="detail-row">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <div>
+                                    <h4>Restoran Teochew &amp; Hakka</h4>
+                                    <p>363-1, Jalan Ampang, Batu 4,<br>Ampang, Kuala Lumpur 50450,<br>Malaysia</p>
+                                </div>
+                            </div>
+
+                            <div class="detail-row">
+                                <i class="fa-solid fa-clock"></i>
+                                <div>
+                                    <h4>Opening Hours</h4>
+                                    <p>Tuesday – Sunday: 10:00 AM – 9:00 PM<br>Monday: Closed</p>
+                                </div>
+                            </div>
+
+                            <div class="detail-row">
+                                <i class="fa-brands fa-whatsapp"></i>
+                                <div>
+                                    <h4>Phone / WhatsApp</h4>
+                                    <p><a href="https://wa.me/60162560181" target="_blank" rel="noopener">+60 16-256
+                                            0181</a></p>
+                                </div>
+                            </div>
+
+                            <div class="detail-row">
+                                <i class="fa-solid fa-share-nodes"></i>
+                                <div>
+                                    <h4>Social</h4>
+                                    <p><a href="https://www.facebook.com/teochewhakka" target="_blank"
+                                            rel="noopener">Facebook: facebook.com/teochewhakka</a><br><a
+                                            href="https://www.instagram.com/teochewhakka/" target="_blank"
+                                            rel="noopener">Instagram: @teochewhakka</a></p>
+                                </div>
+                            </div>
+
+                            <div class="hours-box">
+                                <h4 class="font-heritage fw-bold mb-3">Launch Note</h4>
+                                <p class="mb-0">Opening hours, menu items, photos, and pork-free wording should be
+                                    confirmed by the restaurant owner before final launch.</p>
+                                <div class="hours-note"><i class="fa-solid fa-circle-info mt-1"></i><span>This is a
+                                        concept website, not an official website.</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 reveal">
+                        <div class="map-placeholder" role="img"
+                            aria-label="Google Maps placeholder for Restoran Teochew and Hakka in Ampang Kuala Lumpur">
+                            <div class="map-content">
+                                <div class="map-pin"><i class="fa-solid fa-map-location-dot"></i></div>
+                                <h3 class="font-heritage display-6 fw-bold mb-3">Google Maps Embed Placeholder</h3>
+                                <p class="mb-4">Replace this block with an embedded Google Map before launch, or keep
+                                    the external location button for a lightweight version.</p>
+                                <a class="btn-restaurant btn-ivory"
+                                    href="https://www.google.com/maps/search/?api=1&query=Restoran%20Teochew%20%26%20Hakka%20363-1%20Jalan%20Ampang%20Batu%204"
+                                    target="_blank" rel="noopener"><i class="fa-solid fa-location-arrow"></i> Open
+                                    Google Maps Search</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="contact" class="contact-strip reveal">
+                    <div class="row g-3 align-items-center">
+                        <div class="col-lg-6">
+                            <h3 class="font-heritage fw-bold mb-1">Ready to visit or ask a question?</h3>
+                            <p class="mb-0">Contact the restaurant, check the latest updates, or get directions to Jalan
+                                Ampang.</p>
+                        </div>
+                        <div class="col-lg-6 text-lg-end">
+                            <div class="d-flex flex-wrap justify-content-lg-end gap-2">
+                                <a class="btn-restaurant btn-ivory"
+                                    href="https://www.google.com/maps/search/?api=1&query=Restoran%20Teochew%20%26%20Hakka%20363-1%20Jalan%20Ampang%20Batu%204"
+                                    target="_blank" rel="noopener"><i class="fa-solid fa-location-dot"></i> Get
+                                    Directions</a>
+                                <a class="btn-restaurant btn-ivory" href="https://wa.me/60162560181" target="_blank"
+                                    rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a>
+                                <a class="btn-restaurant btn-ivory" href="https://www.facebook.com/teochewhakka"
+                                    target="_blank" rel="noopener"><i class="fa-brands fa-facebook-f"></i> Visit
+                                    Facebook</a>
+                                <a class="btn-restaurant btn-ivory" href="https://www.instagram.com/teochewhakka/"
+                                    target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> Follow
+                                    Instagram</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4 align-items-end">
+                <div class="col-lg-7">
+                    <div class="footer-brand">Restoran Teochew &amp; Hakka</div>
+                    <p class="mb-3">Authentic traditional Teochew &amp; Hakka dishes in Ampang, Kuala
+                        Lumpur.<br>Pork-free Chinese restaurant.</p>
+                    <div>
+                        <a class="footer-link" href="https://www.facebook.com/teochewhakka" target="_blank"
+                            rel="noopener"><i class="fa-brands fa-facebook-f"></i> facebook.com/teochewhakka</a>
+                        <a class="footer-link" href="https://www.instagram.com/teochewhakka/" target="_blank"
+                            rel="noopener"><i class="fa-brands fa-instagram"></i> @teochewhakka</a>
+                    </div>
+                </div>
+                <div class="col-lg-5 text-lg-end">
+                    <div class="concept-note mb-3"><i class="fa-solid fa-circle-info"></i> Concept website only — not an
+                        official website.</div>
+                    <p class="mb-0 small">© <span id="year"></span> Restoran Teochew &amp; Hakka concept. All details
+                        should be confirmed by the owner before launch.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        $(function () {
+            const $navbar = $('.navbar-restaurant');
+            const $links = $('.navbar-nav .nav-link');
+
+            $('img[data-fallback]').on('error', function () {
+                const fallback = $(this).attr('data-fallback');
+                if (fallback && $(this).attr('src') !== fallback) {
+                    $(this).attr('src', fallback);
+                }
+            });
+
+            function setNavbarState() {
+                $navbar.toggleClass('scrolled', $(window).scrollTop() > 42);
+            }
+
+            function revealOnScroll() {
+                const windowBottom = $(window).scrollTop() + $(window).height();
+                $('.reveal').each(function () {
+                    const itemTop = $(this).offset().top + 70;
+                    if (windowBottom > itemTop) {
+                        $(this).addClass('visible');
+                    }
+                });
+            }
+
+            function setActiveLink() {
+                let current = '';
+                $('section[id], .contact-strip[id]').each(function () {
+                    const sectionTop = $(this).offset().top - 120;
+                    if ($(window).scrollTop() >= sectionTop) {
+                        current = $(this).attr('id');
+                    }
+                });
+
+                $links.removeClass('active');
+                if (current) {
+                    $links.filter('[href="#' + current + '"]').addClass('active');
+                }
+            }
+
+            $('a[href^="#"]').on('click', function (event) {
+                const target = $(this.getAttribute('href'));
+                if (target.length) {
+                    event.preventDefault();
+                    $('html, body').stop().animate({ scrollTop: target.offset().top - 78 }, 650);
+                    $('.navbar-collapse').collapse('hide');
+                }
+            });
+
+            $(window).on('scroll resize', function () {
+                setNavbarState();
+                revealOnScroll();
+                setActiveLink();
+            });
+
+            $('#year').text(new Date().getFullYear());
+            setNavbarState();
+            revealOnScroll();
+            setActiveLink();
+        });
+    </script>
+</body>
+
+</html>
